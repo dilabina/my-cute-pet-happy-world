@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>My Cute Pet: Happy World</title>
+    <!-- Google Fonts: Quicksand & Fredoka for Kawaii aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="mobile-app-wrapper">
+        <div class="mobile-screen-frame">
+
+            <!-- ============================================== -->
+            <!-- 1. SPLASH SCREEN                               -->
+            <!-- ============================================== -->
+            <div id="splash-screen" class="app-screen active">
+                <div class="splash-background">
+                    <div class="cloud cloud-1">☁️</div>
+                    <div class="cloud cloud-2">☁️</div>
+                    <div class="floating-particle p-1">💖</div>
+                    <div class="floating-particle p-2">✨</div>
+                    <div class="floating-particle p-3">⭐</div>
+                </div>
+
+                <div class="splash-content">
+                    <div class="splash-logo-container">
+                        <span class="splash-sub-badge">✨ VIRTUAL PET SIMULATOR ✨</span>
+                        <h1 class="splash-title">My Cute Pet</h1>
+                        <h2 class="splash-subtitle">Happy World</h2>
+                    </div>
+
+                    <!-- Cute Puppy & Kitten Duo Illustration -->
+                    <div class="splash-duo-avatar">
+                        <svg viewBox="0 0 280 180" class="splash-duo-svg">
+                            <!-- Soft drop shadow -->
+                            <ellipse cx="85" cy="165" rx="55" ry="12" fill="rgba(195, 175, 210, 0.35)" />
+                            <ellipse cx="195" cy="165" rx="55" ry="12" fill="rgba(195, 175, 210, 0.35)" />
+                            
+                            <!-- Kitten (Left) -->
+                            <g class="splash-cat bounce-delayed">
+                                <polygon points="45,85 52,45 78,70" fill="#FFF2EB" stroke="#E5B299" stroke-width="3"/>
+                                <polygon points="50,80 56,54 72,71" fill="#FFB7B2" />
+                                <polygon points="125,85 118,45 92,70" fill="#FFF2EB" stroke="#E5B299" stroke-width="3"/>
+                                <polygon points="120,80 114,54 98,71" fill="#FFB7B2" />
+                                <ellipse cx="85" cy="135" rx="42" ry="32" fill="#FFF2EB" stroke="#E5B299" stroke-width="3" />
+                                <ellipse cx="85" cy="98" rx="46" ry="38" fill="#FFF2EB" stroke="#E5B299" stroke-width="3" />
+                                <!-- Cat Face -->
+                                <ellipse cx="70" cy="96" rx="6" ry="8" fill="#5D4037" />
+                                <circle cx="68" cy="93" r="2.5" fill="#FFF" />
+                                <ellipse cx="100" cy="96" rx="6" ry="8" fill="#5D4037" />
+                                <circle cx="98" cy="93" r="2.5" fill="#FFF" />
+                                <ellipse cx="60" cy="106" rx="8" ry="4" fill="#FFB7B2" opacity="0.7" />
+                                <ellipse cx="110" cy="106" rx="8" ry="4" fill="#FFB7B2" opacity="0.7" />
+                                <path d="M82 104 Q85 107 88 104" stroke="#5D4037" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                                <circle cx="85" cy="102" r="3" fill="#FF8FA3" />
+                                <!-- Pink Bow -->
+                                <polygon points="85,125 73,117 73,133" fill="#FF8FA3" />
+                                <polygon points="85,125 97,117 97,133" fill="#FF8FA3" />
+                                <circle cx="85" cy="125" r="4" fill="#FFD166" />
+                            </g>
+
+                            <!-- Puppy (Right) -->
+                            <g class="splash-dog bounce-main">
+                                <path d="M152 75 C135 85 130 115 146 122 C154 123 158 105 158 85 Z" fill="#D99B5B" stroke="#B87B40" stroke-width="2.5"/>
+                                <path d="M238 75 C255 85 260 115 244 122 C236 123 232 105 232 85 Z" fill="#D99B5B" stroke="#B87B40" stroke-width="2.5"/>
+                                <ellipse cx="195" cy="135" rx="42" ry="32" fill="#FEE3B4" stroke="#D99B5B" stroke-width="3" />
+                                <ellipse cx="195" cy="98" rx="46" ry="38" fill="#FEE3B4" stroke="#D99B5B" stroke-width="3" />
+                                <!-- Dog Face -->
+                                <ellipse cx="180" cy="96" rx="6" ry="8" fill="#4A3525" />
+                                <circle cx="178" cy="93" r="2.5" fill="#FFF" />
+                                <ellipse cx="210" cy="96" rx="6" ry="8" fill="#4A3525" />
+                                <circle cx="208" cy="93" r="2.5" fill="#FFF" />
+                                <ellipse cx="170" cy="106" rx="8" ry="4" fill="#FFB7B2" opacity="0.7" />
+                                <ellipse cx="220" cy="106" rx="8" ry="4" fill="#FFB7B2" opacity="0.7" />
+                                <ellipse cx="195" cy="102" rx="5" ry="3.5" fill="#4A3525" />
+                                <path d="M192 105 Q195 110 198 105" stroke="#4A3525" stroke-width="2" fill="none"/>
+                                <path d="M193 107 Q195 114 197 107" fill="#FF8FA3" />
+                                <!-- Blue Bell Collar -->
+                                <path d="M172 125 Q195 133 218 125" stroke="#00B4D8" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+                                <circle cx="195" cy="131" r="5" fill="#FFD166" />
+                            </g>
+
+                            <!-- Big Love Heart -->
+                            <path class="splash-heart-pulse" d="M140 68 C135 55 120 55 120 68 C120 80 140 92 140 92 C140 92 160 80 160 68 C160 55 145 55 140 68 Z" fill="#FF6B8B" />
+                        </svg>
+                    </div>
+
+                    <div class="splash-features-tag">
+                        <span>🌸 Feed & Bath</span>
+                        <span>👗 Cute Outfits</span>
+                        <span>🎮 Mini Games</span>
+                    </div>
+
+                    <button id="splash-play-btn" class="cute-btn btn-primary btn-large pulse-glow">
+                        ▶ PLAY NOW
+                    </button>
+
+                    <div class="splash-music-bar">
+                        <span id="splash-music-status">🎵 Cheerful Music On</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- 2. PET SELECTION SCREEN                        -->
+            <!-- ============================================== -->
+            <div id="pet-select-screen" class="app-screen">
+                <div class="select-screen-header">
+                    <h2>Choose Your Pet Companion</h2>
+                    <p>Select your favorite cutie to adopt and nurture!</p>
+                </div>
+
+                <div class="pet-select-scroll-area">
+                    <div id="pet-select-grid" class="pet-select-grid">
+                        <!-- Populated dynamically: Cat, Dog, Rabbit, Hamster, Panda -->
+                    </div>
+
+                    <div class="pet-naming-card">
+                        <label for="pet-name-input">💖 Give Your Pet a Cute Name:</label>
+                        <input type="text" id="pet-name-input" maxlength="12" placeholder="e.g. Mochi, Luna, Choco..." value="Mochi">
+                    </div>
+                </div>
+
+                <div class="select-screen-footer">
+                    <button id="adopt-pet-btn" class="cute-btn btn-primary btn-large">
+                        ✨ ADOPT & START ADVENTURE
+                    </button>
+                </div>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- 3. MAIN GAME SCREEN                            -->
+            <!-- ============================================== -->
+            <div id="main-game-screen" class="app-screen">
+                <!-- TOP STATUS HUD -->
+                <header class="app-top-hud">
+                    <div class="hud-pet-info">
+                        <div class="hud-badge-level" id="hud-pet-level">Lv. 1</div>
+                        <div class="hud-name-xp">
+                            <span class="hud-pet-name" id="hud-pet-name">Mochi</span>
+                            <div class="hud-xp-track">
+                                <div class="hud-xp-fill" id="hud-xp-bar" style="width: 20%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hud-right-actions">
+                        <div class="hud-coins-pill">
+                            <span class="coin-icon">🪙</span>
+                            <span class="coin-amount" id="hud-coins-count">200</span>
+                        </div>
+                        <button class="hud-circle-btn" id="btn-daily-gift" title="Daily Reward">🎁</button>
+                        <button class="hud-circle-btn" id="quick-audio-toggle" title="Sound">🎵</button>
+                        <button class="hud-circle-btn" id="btn-profile" title="Profile">👤</button>
+                        <button class="hud-circle-btn" id="btn-settings" title="Settings">⚙️</button>
+                    </div>
+                </header>
+
+                <!-- 4 MAIN PET CARE STATUS BARS -->
+                <section class="pet-status-dock">
+                    <div class="status-item" title="Kebahagiaan (Happiness)">
+                        <span class="status-icon">❤️</span>
+                        <div class="status-bar-track">
+                            <div class="status-bar-fill fill-happy" id="stat-bar-happiness" style="width: 85%;"></div>
+                        </div>
+                        <span class="status-num" id="stat-val-happiness">85%</span>
+                    </div>
+
+                    <div class="status-item" title="Tingkat Kenyang (Hunger)">
+                        <span class="status-icon">🍖</span>
+                        <div class="status-bar-track">
+                            <div class="status-bar-fill fill-hunger" id="stat-bar-hunger" style="width: 80%;"></div>
+                        </div>
+                        <span class="status-num" id="stat-val-hunger">80%</span>
+                    </div>
+
+                    <div class="status-item" title="Kebersihan (Hygiene)">
+                        <span class="status-icon">🧼</span>
+                        <div class="status-bar-track">
+                            <div class="status-bar-fill fill-hygiene" id="stat-bar-hygiene" style="width: 80%;"></div>
+                        </div>
+                        <span class="status-num" id="stat-val-hygiene">80%</span>
+                    </div>
+
+                    <div class="status-item" title="Energi (Energy)">
+                        <span class="status-icon">⚡</span>
+                        <div class="status-bar-track">
+                            <div class="status-bar-fill fill-energy" id="stat-bar-energy" style="width: 90%;"></div>
+                        </div>
+                        <span class="status-num" id="stat-val-energy">90%</span>
+                    </div>
+                </section>
+
+                <!-- MAIN VIEWS CONTAINER -->
+                <main class="app-views-viewport">
+
+                    <!-- ========================================== -->
+                    <!-- VIEW 1: HOME (PET ROOM & CARE)             -->
+                    <!-- ========================================== -->
+                    <div id="view-home" class="view-tab-content active">
+                        <div class="pet-room-container" id="main-pet-room">
+                            <!-- Room Wallpaper & Decor Elements -->
+                            <div class="room-wall-layer">
+                                <div class="wall-decor-clock">⏰</div>
+                                <div class="wall-decor-frame">🖼️</div>
+                                <div class="wall-decor-window">🪟</div>
+                            </div>
+
+                            <div class="room-floor-layer">
+                                <!-- Furniture Placement Slots -->
+                                <div class="room-slot slot-bed" id="room-bed-slot"></div>
+                                <div class="room-slot slot-sofa" id="room-sofa-slot"></div>
+                                <div class="room-slot slot-toy" id="room-toy-slot"></div>
+                            </div>
+
+                            <!-- Pet Central Display -->
+                            <div class="pet-stage-wrapper">
+                                <div class="pet-stage" id="pet-display-stage">
+                                    <!-- Dynamic SVG injected here -->
+                                </div>
+                                <div class="pet-shadow-floor"></div>
+                            </div>
+
+                            <!-- Sleep / Night Overlay -->
+                            <div class="sleep-overlay">
+                                <div class="sleep-moon">🌙</div>
+                                <div class="sleep-stars">✨ ⭐ 🌟 ⭐ ✨</div>
+                                <p class="sleep-notice">Pet is having sweet dreams... 💤</p>
+                            </div>
+                        </div>
+
+                        <!-- Care Action Floating Buttons -->
+                        <div class="care-action-bar">
+                            <button class="care-action-btn" data-action="feed">
+                                🍽️ <span>Feed</span>
+                            </button>
+                            <button class="care-action-btn" data-action="bath">
+                                🛁 <span>Bath</span>
+                            </button>
+                            <button class="care-action-btn" data-action="play">
+                                🎾 <span>Play</span>
+                            </button>
+                            <button class="care-action-btn" data-action="sleep">
+                                🌙 <span>Sleep</span>
+                            </button>
+                        </div>
+
+                        <!-- Interactive Care Action Drawer (Feed, Bath, Play) -->
+                        <div class="care-drawer-panel" id="care-action-drawer">
+                            <div id="care-drawer-content" class="care-drawer-inner">
+                                <!-- Injected dynamically -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ========================================== -->
+                    <!-- VIEW 2: DRESS UP (WARDROBE)                -->
+                    <!-- ========================================== -->
+                    <div id="view-wardrobe" class="view-tab-content">
+                        <div class="wardrobe-view-container">
+                            <div class="wardrobe-preview-box">
+                                <div class="preview-pet-stage" id="wardrobe-pet-preview">
+                                    <!-- SVG with real-time equip preview -->
+                                </div>
+                                <span class="preview-tag">Live Dressing Mirror ✨</span>
+                            </div>
+                            <div class="wardrobe-scroll-area" id="wardrobe-items-container">
+                                <!-- Populated dynamically -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ========================================== -->
+                    <!-- VIEW 3: ROOM DECOR                         -->
+                    <!-- ========================================== -->
+                    <div id="view-room" class="view-tab-content">
+                        <div class="room-view-container">
+                            <div class="room-decor-header">
+                                <h3>🛋️ Pet Bedroom Decorator</h3>
+                                <p>Customize wallpaper, floor, bed, and cozy items!</p>
+                            </div>
+                            <div class="room-scroll-area" id="room-decor-container">
+                                <!-- Populated dynamically -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ========================================== -->
+                    <!-- VIEW 4: MINI GAMES HUB                     -->
+                    <!-- ========================================== -->
+                    <div id="view-games" class="view-tab-content">
+                        <div class="minigames-view-container" id="minigames-hub-container">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- ========================================== -->
+                    <!-- VIEW 5: SHOP                               -->
+                    <!-- ========================================== -->
+                    <div id="view-shop" class="view-tab-content">
+                        <div class="shop-view-container" id="shop-view-container">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                </main>
+
+                <!-- BOTTOM NAVIGATION BAR -->
+                <nav class="app-bottom-nav">
+                    <button class="nav-item active" data-tab="home">
+                        <span class="nav-icon">🏠</span>
+                        <span class="nav-label">Home</span>
+                    </button>
+                    <button class="nav-item" data-tab="wardrobe">
+                        <span class="nav-icon">👗</span>
+                        <span class="nav-label">Dress Up</span>
+                    </button>
+                    <button class="nav-item" data-tab="room">
+                        <span class="nav-icon">🛋️</span>
+                        <span class="nav-label">Room</span>
+                    </button>
+                    <button class="nav-item" data-tab="games">
+                        <span class="nav-icon">🎮</span>
+                        <span class="nav-label">Games</span>
+                    </button>
+                    <button class="nav-item" data-tab="shop">
+                        <span class="nav-icon">🛒</span>
+                        <span class="nav-label">Shop</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- ============================================== -->
+            <!-- MODALS                                         -->
+            <!-- ============================================== -->
+
+            <!-- Mini Game Arena Modal (Canvas / Interactive) -->
+            <div id="minigame-arena-modal" class="app-modal">
+                <div class="modal-dialog arena-dialog">
+                    <div class="modal-header">
+                        <h3 id="minigame-modal-title">Mini Game</h3>
+                        <button class="modal-close" id="close-minigame-btn">✖</button>
+                    </div>
+                    <div class="modal-body arena-body" id="minigame-arena-container">
+                        <!-- Canvas or DOM mini game arena -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mini Game Result Modal -->
+            <div id="minigame-result-modal" class="app-modal">
+                <div class="modal-dialog result-dialog">
+                    <div class="result-confetti">🎉 🌟 ✨ 🎊</div>
+                    <h3 id="result-game-title">Game Over</h3>
+                    <div class="result-score-tag" id="result-game-score">Score: 120</div>
+                    <div class="result-coins-won" id="result-game-coins">+45 Coins 🪙</div>
+                    <div class="result-btn-row">
+                        <button class="cute-btn btn-secondary" id="result-exit-btn">Exit to Hub</button>
+                        <button class="cute-btn btn-primary" id="result-play-again-btn">Play Again</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Level Up Fanfare Modal -->
+            <div id="levelup-modal" class="app-modal">
+                <div class="modal-dialog levelup-dialog">
+                    <div class="levelup-stars">🌟 ⭐ 🌟</div>
+                    <h2>LEVEL UP!</h2>
+                    <h3 id="levelup-number" class="highlight-level">Level 2!</h3>
+                    <p>Your pet is growing happier and stronger!</p>
+                    <div class="levelup-reward-box" id="levelup-bonus">+100 Shiny Coins 🪙</div>
+                    <button class="cute-btn btn-primary" id="levelup-ok-btn">AWESOME!</button>
+                </div>
+            </div>
+
+            <!-- Profile & Achievements Modal -->
+            <div id="profile-modal" class="app-modal"></div>
+
+            <!-- Settings Modal -->
+            <div id="settings-modal" class="app-modal"></div>
+
+            <!-- 7-Day Daily Reward Modal -->
+            <div id="daily-modal" class="app-modal"></div>
+
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/audio.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/pet.js"></script>
+    <script src="js/care.js"></script>
+    <script src="js/wardrobe.js"></script>
+    <script src="js/room.js"></script>
+    <script src="js/minigames.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
